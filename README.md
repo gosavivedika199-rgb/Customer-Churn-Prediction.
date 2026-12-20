@@ -116,7 +116,12 @@ streamlit run app.py
 - Add more model explainability visualizations.
 - Deploy the application online.
 - Explore customer retention strategies based on model predictions.
+- 
+## Live Demo
 
+Try the deployed application here:
+
+[Customer Churn Prediction App]https://customer-churn-prediction-bdvnzqrxabypm36wirjnur.streamlit.app/
 ## Author
 
 **Vedika Gosavi**
